@@ -22,7 +22,7 @@
     <relativePath>../pom.xml</relativePath>
   </parent>
   <artifactId>jjwt</artifactId>
-  <version>0.13.0-lineaje-02</version>
+  <version>0.13.0-lineaje-03</version>
   <name>JJWT :: Legacy Transitive Dependency Jar</name>
   <description>Legacy dependency. Please update your dependencies as documented here:
         https://github.com/jwtk/jjwt#installation
@@ -78,7 +78,7 @@
     <connection>scm:git:jwtk-jjwt</connection>
     <developerConnection>scm:git:jwtk-jjwt</developerConnection>
     <url>jwtk-jjwt</url>
-    <tag>0.13.0-lineaje-02</tag>
+    <tag>0.13.0-lineaje-03</tag>
   </scm>
   <contributors>
     <contributor>
